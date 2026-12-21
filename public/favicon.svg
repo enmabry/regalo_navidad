@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="6" fill="#FAF7F2"/>
+  <rect x="4" y="4" width="56" height="56" rx="3" fill="none" stroke="#C69F4E" stroke-width="1.6"/>
+  <!-- Coquette velvet bow -->
+  <path d="M32 30 C23 19, 10 21, 12 31 C14 38, 24 37, 32 32 Z" fill="#F0B7C5" stroke="#681326" stroke-width="1.5"/>
+  <path d="M32 30 C41 19, 54 21, 52 31 C50 38, 40 37, 32 32 Z" fill="#F0B7C5" stroke="#681326" stroke-width="1.5"/>
+  <path d="M29 33 L21 48 L27 45 L31 34 Z" fill="#F0B7C5" stroke="#681326" stroke-width="1.4"/>
+  <path d="M35 33 L43 48 L37 45 L33 34 Z" fill="#F0B7C5" stroke="#681326" stroke-width="1.4"/>
+  <circle cx="32" cy="31" r="4.5" fill="#681326" stroke="#C69F4E" stroke-width="1.2"/>
+  <path d="M32 10 L33.5 14 L37.5 15.5 L33.5 17 L32 21 L30.5 17 L26.5 15.5 L30.5 14 Z" fill="#C69F4E"/>
+</svg>

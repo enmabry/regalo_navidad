@@ -1,0 +1,169 @@
+@import "tailwindcss";
+
+:root {
+  --paper-linen: #faf7f2;
+  --kraft: #dfc7ad;
+  --kraft-soft: #f1e8dc;
+  --burgundy: #681326;
+  --kiko-red: #b81d24;
+  --blush-ribbon: #f0b7c5;
+  --pine-green: #2a5748;
+  --gold-foil: #c69f4e;
+  --ink-charcoal: #26201e;
+  --ink-muted: #665852;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+  margin: 0;
+  padding: 0;
+  font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  color: var(--ink-charcoal);
+  background-color: var(--paper-linen);
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+.font-serif-editorial {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+}
+
+.font-micro {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  text-transform: uppercase;
+  letter-spacing: 0.16em;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.font-handwriting {
+  font-family: 'Caveat', cursive;
+}
+
+/* True metallic gold foil text effect */
+.text-gold-foil {
+  background: linear-gradient(135deg, #b88b32 0%, #e5c97b 46%, #a67c2e 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  color: #b88b32;
+}
+
+/* Tactile stationery cards — hairline gold & burgundy borders, crisp 3px corners, no heavy shadows */
+.stationery-card {
+  background-color: #faf7f2;
+  border: 1px solid #c69f4e;
+  border-radius: 3px;
+  box-shadow: 0 2px 12px rgba(38, 32, 30, 0.045);
+}
+
+.stationery-double-border {
+  position: relative;
+  background-color: #faf7f2;
+  border: 1px solid #c69f4e;
+  border-radius: 3px;
+  box-shadow:
+    inset 0 0 0 4px #faf7f2,
+    inset 0 0 0 5px rgba(104, 19, 38, 0.14),
+    0 2px 14px rgba(38, 32, 30, 0.04);
+}
+
+.kraft-panel {
+  background-color: #f1e8dc;
+  border: 1px solid rgba(104, 19, 38, 0.16);
+  border-radius: 3px;
+}
+
+/* Refined Editorial Tactile Buttons */
+.ed-btn {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  font-size: 11.5px;
+  font-weight: 600;
+  border-radius: 2px;
+  transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease, transform 0.15s ease;
+  cursor: pointer;
+  user-select: none;
+}
+
+.ed-btn:active {
+  transform: scale(0.98);
+}
+
+.ed-btn-burgundy {
+  background-color: #681326;
+  color: #faf7f2;
+  border: 1px solid #681326;
+}
+
+.ed-btn-burgundy:hover {
+  background-color: #b81d24;
+  border-color: #b81d24;
+}
+
+.ed-btn-pine {
+  background-color: #2a5748;
+  color: #faf7f2;
+  border: 1px solid #2a5748;
+}
+
+.ed-btn-pine:hover {
+  background-color: #204538;
+  border-color: #204538;
+}
+
+.ed-btn-blush {
+  background-color: #f0b7c5;
+  color: #681326;
+  border: 1px solid rgba(104, 19, 38, 0.3);
+}
+
+.ed-btn-blush:hover {
+  background-color: #e9a4b5;
+}
+
+.ed-btn-paper {
+  background-color: #faf7f2;
+  color: #26201e;
+  border: 1px solid #c69f4e;
+}
+
+.ed-btn-paper:hover {
+  background-color: #f1e8dc;
+  border-color: #681326;
+  color: #681326;
+}
+
+/* Subtle metallic foil sparkle shimmer */
+@keyframes goldDrift {
+  0%,
+  100% {
+    opacity: 0.35;
+    transform: scale(0.9);
+  }
+  50% {
+    opacity: 0.9;
+    transform: scale(1.1);
+  }
+}
+
+.star-twinkle {
+  animation: goldDrift var(--twinkle-dur, 3.2s) ease-in-out var(--twinkle-delay, 0s) infinite;
+}
+
+@media print {
+  body {
+    background: #faf7f2 !important;
+  }
+
+  .no-print {
+    display: none !important;
+  }
+}
